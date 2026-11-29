@@ -53,7 +53,7 @@
         '<p class="tl-eyebrow">Sin compromiso</p>' +
         '<h2 id="tl-titulo" class="tl-titulo">Te llamamos</h2>' +
         '<p class="tl-intro">Déjanos tu nombre y tu teléfono y te llamamos para resolver tus dudas o darte cita. De lunes a viernes, de 10:00 a 20:00.</p>' +
-        '<form novalidate>' +
+        '<form novalidate action="' + PANEL + '/api/leads/website" method="post">' +
           '<label class="tl-c"><span>Nombre</span><input name="nombre" autocomplete="name" required minlength="2" maxlength="120"></label>' +
           '<label class="tl-c"><span>Teléfono</span><input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"></label>' +
           '<label class="tl-c"><span>¿Cuándo te viene bien?</span><select name="cuando">' +
