@@ -10,7 +10,7 @@ Cada página de esta web tiene versión en markdown: añade `index.md` a su URL 
 - **Sector:** centro de estética (estética personal, no medicina estética)
 - **Dirección:** Calle Diego de León 58, escalera A, bajo izquierda, 28006 Madrid (distrito de Salamanca)
 - **Metro:** Diego de León (líneas 4, 5 y 6), a pocos minutos a pie
-- **Teléfono y WhatsApp:** +34 692 601 791
+- **Teléfono:** botón «Te llamamos» de la web: dejas tu nombre y tu teléfono y el centro te llama (L-V, 10:00-20:00)
 - **Contacto por escrito:** formulario de https://www.estetica-madrid.es/contacto/
 - **Horario:** lunes a viernes, de 10:00 a 20:00. Sábados y domingos, cerrado. Siempre con cita previa.
 - **Formas de pago:** tarjeta o efectivo, al terminar la sesión. Sin financiación ni permanencia.
@@ -59,7 +59,7 @@ Tarifa completa: https://www.estetica-madrid.es/tarifas/
 70 € la sesión de 60 minutos, o 250 € el pack de cinco (50 € por sesión), con IVA incluido.
 
 ### ¿Hace falta cita previa?
-Sí. Se atiende solo con cita, que se pide por WhatsApp o llamando al +34 692 601 791, o con el formulario de contacto.
+Sí. Se atiende solo con cita, que se pide con el botón «Te llamamos» de la web o con el formulario de contacto.
 
 ### ¿La primera valoración se cobra?
 No. Es gratuita y sin compromiso, aunque después no se empiece ningún tratamiento.

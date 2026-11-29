@@ -30,7 +30,7 @@
 <meta name="ICBM" content="40.434669, -3.677107">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=tl1">
 <script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});(function(w,d,i){var c=0;function l(){if(c)return;c=1;var s=d.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id="+i;d.head.appendChild(s)}["pointerdown","keydown","touchstart","scroll"].forEach(function(e){w.addEventListener(e,l,{once:true,passive:true})});w.addEventListener("load",function(){setTimeout(l,7000)})})(window,document,"GTM-TRT5456D");</script>
 </head>
 <body>
@@ -69,7 +69,7 @@
         <li class="nav-item"><a class="nav-link" href="/blog/" aria-current="page">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="/contacto/">Contacto</a></li>
       </ul>
-      <a class="header-cta" href="https://api.whatsapp.com/send/?phone=34692601791&amp;text=Hola%21+Quiero+pedir+cita+en+Est%C3%A9tica+Madrid.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">Pide tu cita</a>
+      <button type="button" class="header-cta" data-te-llamamos>Te llamamos</button>
     </nav>
   </div>
 </header>
@@ -117,7 +117,7 @@
 <p><strong>El retoque de fijación se hace a las 4-6 semanas y va incluido en el precio; después, un repaso de mantenimiento cada 12-18 meses.</strong></p>
 <p>En ese retoque se corrige lo que no haya asentado bien, se ajusta el color si ha quedado más claro de lo previsto y se refuerzan las zonas de la cola de la ceja, que es donde el pigmento aguanta menos. La duración total va de 1 a 3 años: en pieles grasas más cerca del año, en pieles secas puede llegar a tres. La exposición solar es el factor que más acorta ese plazo, más que cualquier cosmética.</p>
 <p>Puedes ver el detalle de la técnica y de las contraindicaciones en <a href="/micropigmentacion-cejas-madrid/">la página de micropigmentación de cejas</a>, y los precios en <a href="/tarifas/">las tarifas</a>.</p>
-<p class="updated">Última actualización: <time datetime="2026-08-11">agosto de 2026</time></p></div></div></section><section class="cta-band section-lazy"><div class="container"><p class="eyebrow">Reserva</p><h2 class="cta-title">¿Dudas con tus cejas recién pigmentadas?</h2><p class="cta-text">Escríbenos con una foto y te decimos si lo que ves es normal o hay que verlo en cabina.</p><div class="btn-row"><a class="btn btn-light" href="https://api.whatsapp.com/send/?phone=34692601791&amp;text=Hola!%20He%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20sobre%20micropigmentaci%C3%B3n%20y%20quiero%20pedir%20cita.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">Escríbenos por WhatsApp</a><a class="btn btn-ghost" href="tel:+34692601791">Llamar al 692 601 791</a></div><div class="cta-meta"><span>Calle Diego de León 58, escalera A, bajo izquierda · 28006 Madrid</span><span>Lunes a viernes, 10:00 – 20:00</span><span><a href="/contacto/">Cómo llegar al centro</a></span></div></div></section>
+<p class="updated">Última actualización: <time datetime="2026-08-11">agosto de 2026</time></p></div></div></section><section class="cta-band section-lazy"><div class="container"><p class="eyebrow">Reserva</p><h2 class="cta-title">¿Dudas con tus cejas recién pigmentadas?</h2><p class="cta-text">Escríbenos con una foto y te decimos si lo que ves es normal o hay que verlo en cabina.</p><div class="btn-row"><button type="button" class="btn btn-light" data-te-llamamos>Te llamamos</button></div><div class="cta-meta"><span>Calle Diego de León 58, escalera A, bajo izquierda · 28006 Madrid</span><span>Lunes a viernes, 10:00 – 20:00</span><span><a href="/contacto/">Cómo llegar al centro</a></span></div></div></section>
 <!-- formulario-neutralb -->
 <section class="nb-form-sec" id="formulario" style="padding:clamp(2.5rem,6vw,4.5rem) 1.2rem">
   <div style="max-width:1100px;margin-inline:auto"><div data-nb-form></div></div>
@@ -148,7 +148,7 @@
         <div class="footer-col">
           <h2 class="footer-head">Contacto</h2>
           <ul class="footer-contact">
-            <li><strong>Teléfono y WhatsApp</strong><a href="tel:+34692601791">+34 692 601 791</a></li>
+            <li><strong>Teléfono</strong><button type="button" data-te-llamamos>Te llamamos</button></li>
             <li><strong>Correo electrónico</strong><a href="/contacto/">Formulario de contacto</a></li>
             <li><strong>Dirección</strong>Calle Diego de León 58, escalera A, bajo izquierda<br>28006 Madrid (barrio de Salamanca)</li>
             <li><strong>Horario</strong>Lunes a viernes, 10:00 – 20:00<br>Sábados y domingos, cerrado</li>
@@ -190,6 +190,7 @@
   </div>
 </footer>
 
+<script defer src="/assets/te-llamamos.js?v=1"></script>
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["BeautySalon","HealthAndBeautyBusiness"],"@id":"https://www.estetica-madrid.es/#business","name":"Centro Estética Madrid","url":"https://www.estetica-madrid.es/","telephone":"+34692601791","address":{"@type":"PostalAddress","streetAddress":"Calle Diego de León 58, escalera A, bajo izquierda","addressLocality":"Madrid","addressRegion":"Comunidad de Madrid","postalCode":"28006","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":40.434669,"longitude":-3.677107}},{"@type":"BlogPosting","@id":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/#post","headline":"Cuidados después de la micropigmentación de cejas: los 14 primeros días","description":"El resultado se decide fuera de la cabina. Qué evitar, qué hacer cada día y por qué el color baja tanto en la primera semana.","url":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/","datePublished":"2026-07-03","dateModified":"2026-08-11","image":"https://www.estetica-madrid.es/img/blog-cuidados-micropigmentacion.webp?v=17453949","inLanguage":"es-ES","wordCount":1300,"articleSection":"Micropigmentación","author":{"@id":"https://www.estetica-madrid.es/#business"},"publisher":{"@id":"https://www.estetica-madrid.es/#business"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/#webpage","url":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/","breadcrumb":{"@id":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/#breadcrumb"}}},{"@type":"BreadcrumbList","@id":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.estetica-madrid.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.estetica-madrid.es/blog/"},{"@type":"ListItem","position":3,"name":"Cuidados después de la micropigmentación de cejas: los 14 primeros días","item":"https://www.estetica-madrid.es/blog/cuidados-micropigmentacion-cejas/"}]}]}</script>
 

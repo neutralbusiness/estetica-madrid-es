@@ -30,7 +30,7 @@
 <meta name="ICBM" content="40.434669, -3.677107">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=tl1">
 <script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});(function(w,d,i){var c=0;function l(){if(c)return;c=1;var s=d.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id="+i;d.head.appendChild(s)}["pointerdown","keydown","touchstart","scroll"].forEach(function(e){w.addEventListener(e,l,{once:true,passive:true})});w.addEventListener("load",function(){setTimeout(l,7000)})})(window,document,"GTM-TRT5456D");</script>
 </head>
 <body>
@@ -69,7 +69,7 @@
         <li class="nav-item"><a class="nav-link" href="/blog/" aria-current="page">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="/contacto/">Contacto</a></li>
       </ul>
-      <a class="header-cta" href="https://api.whatsapp.com/send/?phone=34692601791&amp;text=Hola%21+Quiero+pedir+cita+en+Est%C3%A9tica+Madrid.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">Pide tu cita</a>
+      <button type="button" class="header-cta" data-te-llamamos>Te llamamos</button>
     </nav>
   </div>
 </header>
@@ -112,7 +112,7 @@
 <p><strong>Sí, una sesión cada tres o cuatro semanas mantiene el resultado sin necesidad de repetir el tratamiento completo.</strong></p>
 <p>La celulitis no es una infección que se cure: es una característica del tejido que se puede mejorar mucho y que vuelve a instalarse si se abandona por completo. Lo que sí cambia es el punto de partida. Quien mantiene una sesión mensual y camina con regularidad conserva casi todo el resultado durante años; quien lo deja del todo suele volver a niveles parecidos en seis u ocho meses. No hace falta hacer dieta, pero sí beber agua el día de la sesión y el siguiente.</p>
 <p>Si tienes dudas sobre tu caso concreto, en la valoración inicial medimos y te decimos cuántas sesiones creemos que necesitas, con el coste total. Puedes ver los rangos en <a href="/tarifas/">las tarifas</a> y el detalle de la técnica en <a href="/maderoterapia-madrid/">la página de maderoterapia</a>.</p>
-<p class="updated">Última actualización: <time datetime="2026-08-11">agosto de 2026</time></p></div></div></section><section class="cta-band section-lazy"><div class="container"><p class="eyebrow">Reserva</p><h2 class="cta-title">¿Quieres saber cuántas sesiones necesitas tú?</h2><p class="cta-text">Medimos la zona en la valoración inicial y te damos el número de sesiones y el coste total. Gratis y sin compromiso.</p><div class="btn-row"><a class="btn btn-light" href="https://api.whatsapp.com/send/?phone=34692601791&amp;text=Hola!%20He%20le%C3%ADdo%20vuestro%20art%C3%ADculo%20sobre%20maderoterapia%20y%20quiero%20pedir%20cita.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">Escríbenos por WhatsApp</a><a class="btn btn-ghost" href="tel:+34692601791">Llamar al 692 601 791</a></div><div class="cta-meta"><span>Calle Diego de León 58, escalera A, bajo izquierda · 28006 Madrid</span><span>Lunes a viernes, 10:00 – 20:00</span><span><a href="/contacto/">Cómo llegar al centro</a></span></div></div></section>
+<p class="updated">Última actualización: <time datetime="2026-08-11">agosto de 2026</time></p></div></div></section><section class="cta-band section-lazy"><div class="container"><p class="eyebrow">Reserva</p><h2 class="cta-title">¿Quieres saber cuántas sesiones necesitas tú?</h2><p class="cta-text">Medimos la zona en la valoración inicial y te damos el número de sesiones y el coste total. Gratis y sin compromiso.</p><div class="btn-row"><button type="button" class="btn btn-light" data-te-llamamos>Te llamamos</button></div><div class="cta-meta"><span>Calle Diego de León 58, escalera A, bajo izquierda · 28006 Madrid</span><span>Lunes a viernes, 10:00 – 20:00</span><span><a href="/contacto/">Cómo llegar al centro</a></span></div></div></section>
 <!-- formulario-neutralb -->
 <section class="nb-form-sec" id="formulario" style="padding:clamp(2.5rem,6vw,4.5rem) 1.2rem">
   <div style="max-width:1100px;margin-inline:auto"><div data-nb-form></div></div>
@@ -143,7 +143,7 @@
         <div class="footer-col">
           <h2 class="footer-head">Contacto</h2>
           <ul class="footer-contact">
-            <li><strong>Teléfono y WhatsApp</strong><a href="tel:+34692601791">+34 692 601 791</a></li>
+            <li><strong>Teléfono</strong><button type="button" data-te-llamamos>Te llamamos</button></li>
             <li><strong>Correo electrónico</strong><a href="/contacto/">Formulario de contacto</a></li>
             <li><strong>Dirección</strong>Calle Diego de León 58, escalera A, bajo izquierda<br>28006 Madrid (barrio de Salamanca)</li>
             <li><strong>Horario</strong>Lunes a viernes, 10:00 – 20:00<br>Sábados y domingos, cerrado</li>
@@ -185,6 +185,7 @@
   </div>
 </footer>
 
+<script defer src="/assets/te-llamamos.js?v=1"></script>
 <script src="/assets/site.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["BeautySalon","HealthAndBeautyBusiness"],"@id":"https://www.estetica-madrid.es/#business","name":"Centro Estética Madrid","url":"https://www.estetica-madrid.es/","telephone":"+34692601791","address":{"@type":"PostalAddress","streetAddress":"Calle Diego de León 58, escalera A, bajo izquierda","addressLocality":"Madrid","addressRegion":"Comunidad de Madrid","postalCode":"28006","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":40.434669,"longitude":-3.677107}},{"@type":"BlogPosting","@id":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/#post","headline":"¿Cuántas sesiones de maderoterapia necesitas? Lo que vemos en cabina","description":"Entre 6 y 10 sesiones para un tratamiento completo, con los primeros cambios en la tercera o cuarta. Te contamos de qué depende y cómo lo medimos.","url":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/","datePublished":"2026-06-12","dateModified":"2026-11-16","image":"https://www.estetica-madrid.es/img/blog-maderoterapia-sesiones.webp?v=9f8b02ea","inLanguage":"es-ES","wordCount":1250,"articleSection":"Maderoterapia","author":{"@id":"https://www.estetica-madrid.es/#business"},"publisher":{"@id":"https://www.estetica-madrid.es/#business"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/#webpage","url":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/","breadcrumb":{"@id":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/#breadcrumb"}}},{"@type":"BreadcrumbList","@id":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.estetica-madrid.es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.estetica-madrid.es/blog/"},{"@type":"ListItem","position":3,"name":"¿Cuántas sesiones de maderoterapia necesitas? Lo que vemos en cabina","item":"https://www.estetica-madrid.es/blog/cuantas-sesiones-maderoterapia/"}]}]}</script>
 
