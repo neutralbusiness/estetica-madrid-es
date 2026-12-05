@@ -1,3 +1,4 @@
+const __minus = (s) => s.replace(/(%[0-9a-fA-F]{2})|[A-Z]+/g, (m, e) => (e ? e.toUpperCase() : m.toLowerCase()));
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -10,7 +11,7 @@ export default {
     const skip = path.startsWith('/.well-known/') || path.endsWith('.md');
     if (!skip && (request.method === 'GET' || request.method === 'HEAD')) {
       let target = path;
-      if (/[A-Z]/.test(target) && !/\.[a-z0-9]+$/i.test(target)) target = target.toLowerCase();
+      if (/[A-Z]/.test(target.replace(/%[0-9A-Fa-f]{2}/g, "")) && !/\.[a-z0-9]+$/i.test(target)) target = __minus(target);
       if (target.endsWith('/index.html')) target = target.slice(0, -10);
       if (target !== path) {
         url.pathname = target;
